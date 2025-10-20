@@ -1,0 +1,14 @@
+import matplotlib.pyplot as plott 
+                                       
+categories = ['Electronics', 'Furniture', 'Clothing', 'Food', 'Toys']
+category_sales = [1500, 1200, 950, 1800, 700]
+
+color_multiple=['red', 'green', 'blue', 'yellow', 'violet']
+plott.bar(categories, category_sales,  color=color_multiple)
+
+plott.title('sales by produt categoriy')
+plott.xlabel('category')
+plott.ylabel('total sales(s)')
+plott.grid(True)
+plott.legend('barchar')
+plott.show()
